@@ -5,7 +5,7 @@ FROM node:22-alpine AS base
 RUN npm install -g npm@^11
 
 # Install system dependencies (aligned with @tambo-ai-cloud/api)
-RUN apk add --no-cache gcompat dumb-init
+RUN apk add --no-cache gcompat dumb-init wget
 
 # ---- /base ----
 
